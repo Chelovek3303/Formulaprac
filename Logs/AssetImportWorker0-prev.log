@@ -1,0 +1,712 @@
+Using pre-set license
+Built from '6000.0/respin/6000.0.58f2-44b8bf3a32' branch; Version is '6000.0.58f2 (92dee566b325) revision 9625317'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Professional' Language: 'ru' Physical Memory: 16011 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2026-03-03T23:46:10Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.58f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/Abakar/Desktop/f1/F1Sim
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+63619
+-job-worker-count
+9
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Abakar/Desktop/f1/F1Sim
+C:/Users/Abakar/Desktop/f1/F1Sim
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [8340]  Target information:
+
+Player connection [8340]  * "[IP] 26.45.135.78 [Port] 0 [Flags] 2 [Guid] 2821278486 [EditorId] 2821278486 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-IEP200K) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8340]  * "[IP] 192.168.0.100 [Port] 0 [Flags] 2 [Guid] 2821278486 [EditorId] 2821278486 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-IEP200K) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8340] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8340] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 9
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 3.99 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.58f2 (92dee566b325)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.58f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Abakar/Desktop/f1/F1Sim/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+    Vendor:   NVIDIA
+    VRAM:     7956 MB
+    Driver:   32.0.15.9174
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.58f2/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.58f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.58f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56476
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.58f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.58f2/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 0.009463 seconds.
+- Loaded All Assemblies, in  0.542 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.498 seconds
+Domain Reload Profiling: 1040ms
+	BeginReloadAssembly (201ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (46ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (69ms)
+	LoadAllAssembliesAndSetupDomain (213ms)
+		LoadAssemblies (197ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (207ms)
+			TypeCache.Refresh (205ms)
+				TypeCache.ScanAssembly (185ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (500ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (433ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (24ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (216ms)
+			ProcessInitializeOnLoadMethodAttributes (98ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.068 seconds
+Refreshing native plugins compatible for Editor in 1.30 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.970 seconds
+Domain Reload Profiling: 2033ms
+	BeginReloadAssembly (244ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (43ms)
+	RebuildCommonClasses (49ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (47ms)
+	LoadAllAssembliesAndSetupDomain (710ms)
+		LoadAssemblies (560ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (301ms)
+			TypeCache.Refresh (225ms)
+				TypeCache.ScanAssembly (202ms)
+			BuildScriptInfoCaches (58ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (970ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (695ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (8ms)
+			BeforeProcessingInitializeOnLoad (136ms)
+			ProcessInitializeOnLoadAttributes (488ms)
+			ProcessInitializeOnLoadMethodAttributes (55ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 1.44 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6088 unused Assets / (4.9 MB). Loaded Objects now: 6776.
+Memory consumption went from 134.0 MB to 129.1 MB.
+Total: 14.793800 ms (FindLiveObjects: 1.384500 ms CreateObjectMapping: 1.296900 ms MarkObjects: 6.549600 ms  DeleteObjects: 5.560900 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 44569.325669 seconds.
+  path: Assets/InputSystem_Actions.inputactions
+  artifactKey: Guid(052faaac586de48259a63d0c4782560b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/InputSystem_Actions.inputactions using Guid(052faaac586de48259a63d0c4782560b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '62bb0a8af6a1d9fd72c0d7c1d66a0694') in 0.3515833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.7_gameasset_BaseColor.png
+  artifactKey: Guid(c51f2f506d7cfbc4aacb562a68621675) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.7_gameasset_BaseColor.png using Guid(c51f2f506d7cfbc4aacb562a68621675) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '80512571586ca38f27817aac12a3a090') in 0.0636893 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Materials/New Physics Material.physicMaterial
+  artifactKey: Guid(c3be02e413b1e9b43a8db9d94c619817) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Materials/New Physics Material.physicMaterial using Guid(c3be02e413b1e9b43a8db9d94c619817) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '751fea68e4d197c1adff16f5e08999c7') in 0.0174885 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.4_gameasset_Normal.png
+  artifactKey: Guid(330207d908f57674eaec7e182a106597) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.4_gameasset_Normal.png using Guid(330207d908f57674eaec7e182a106597) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '64c3874604e54d2bb00b534a052098e7') in 0.0267603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Materials/Ground.mat
+  artifactKey: Guid(7a3e24a5e65b9bf4086b4deecb31ef30) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Materials/Ground.mat using Guid(7a3e24a5e65b9bf4086b4deecb31ef30) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '779870a1a960bae5665da9cef09294a6') in 0.0403373 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.5_gameasset_BaseColor.png
+  artifactKey: Guid(c9544d097f3653c449c18257ad263c16) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.5_gameasset_BaseColor.png using Guid(c9544d097f3653c449c18257ad263c16) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2f28532df60802d9e9447f712e879faf') in 0.0247501 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Body_Wings_base_silverwheels.png
+  artifactKey: Guid(c171517ed0d26f246a5d3318a8ee146f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Body_Wings_base_silverwheels.png using Guid(c171517ed0d26f246a5d3318a8ee146f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a671464053b50feb4a1e2ca44bfa78f6') in 0.0230283 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/TutorialInfo/Icons/URP.png
+  artifactKey: Guid(727a75301c3d24613a3ebcec4a24c2c8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TutorialInfo/Icons/URP.png using Guid(727a75301c3d24613a3ebcec4a24c2c8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e9b5ac162c4d1b95d80165bb38908e3') in 0.0220607 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.3_gameasset.mat
+  artifactKey: Guid(5d43071a73e4b2c45b64e300fe3f1eb6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.3_gameasset.mat using Guid(5d43071a73e4b2c45b64e300fe3f1eb6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '23e1cd509b3c7253247e725015b1f185') in 0.0261673 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.6_gameasset_Normal.png
+  artifactKey: Guid(a9052a616d04f1d43847960778923e28) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.6_gameasset_Normal.png using Guid(a9052a616d04f1d43847960778923e28) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6c28ec9f57edbafd1dac2120a2654c2b') in 0.0280352 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Tyre_roughness.png
+  artifactKey: Guid(435e813e8cfba3545b7b1549d275b2ca) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Tyre_roughness.png using Guid(435e813e8cfba3545b7b1549d275b2ca) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ecc8c31862a82c408978f9c18af6fe75') in 0.0240438 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/TutorialInfo/Scripts/Readme.cs
+  artifactKey: Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TutorialInfo/Scripts/Readme.cs using Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '462ef67fe31d28e83aa0e3dd8d4b7f4f') in 0.0182484 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.3_gameasset_Normal.png
+  artifactKey: Guid(6c01a7c6ad09153419d075ac72119cba) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.3_gameasset_Normal.png using Guid(6c01a7c6ad09153419d075ac72119cba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '456199dc70de01a152a3cd99ad3e9dbb') in 0.022478 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Settings/Mobile_Renderer.asset
+  artifactKey: Guid(65bc7dbf4170f435aa868c779acfb082) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/Mobile_Renderer.asset using Guid(65bc7dbf4170f435aa868c779acfb082) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '203ad1e0c282f871cbae7cbd90745354') in 0.0286119 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.7_gameasset_Normal.png
+  artifactKey: Guid(a6b163a56f86bd74099fd53e15c277d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.7_gameasset_Normal.png using Guid(a6b163a56f86bd74099fd53e15c277d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5968d428d670c9caa357cd9fc1b8813d') in 0.0235824 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.4_gameasset_BaseColor.png
+  artifactKey: Guid(222a636b649496249b8d6b37b37b0c23) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.4_gameasset_BaseColor.png using Guid(222a636b649496249b8d6b37b37b0c23) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5f7901865a3e1e93f3027b2bc3ecb526') in 0.0246209 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.11_gameasset_Normal.png
+  artifactKey: Guid(6edad4a06ebcf034c963e8c6298d2e9f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.11_gameasset_Normal.png using Guid(6edad4a06ebcf034c963e8c6298d2e9f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f68f7631a99e43f3fb019deb8bce7087') in 0.0270967 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Materials/Carbon.mat
+  artifactKey: Guid(3925fd38ffe254e43892d41a2e264d77) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Materials/Carbon.mat using Guid(3925fd38ffe254e43892d41a2e264d77) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b92d3ac71b08fb536b65d4cf9da49f0a') in 0.0276247 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Materials/Tyre.mat
+  artifactKey: Guid(85f05eafcb7a0d145b0f5515185b2076) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Materials/Tyre.mat using Guid(85f05eafcb7a0d145b0f5515185b2076) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '76494a9bce69ef7059bf9598eca727d3') in 0.0337841 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Materials/Titanium.mat
+  artifactKey: Guid(6b83a6d8a7858b94897144543aee0c6c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Materials/Titanium.mat using Guid(6b83a6d8a7858b94897144543aee0c6c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ca4d57593829e4cec153707c44e8783c') in 0.0320659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.4_gameasset_BaseColor.png
+  artifactKey: Guid(bb93e8c00f28110448b18c57a82592d2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.4_gameasset_BaseColor.png using Guid(bb93e8c00f28110448b18c57a82592d2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '58c11883bff4b11e966d42b00d49b30d') in 0.024784 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Materials/Details.mat
+  artifactKey: Guid(805499becac1af24da16ba31e3e4178d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Materials/Details.mat using Guid(805499becac1af24da16ba31e3e4178d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6690ffd53eecf9f57fd36eb66e086ac9') in 0.029572 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Carbon_base.png
+  artifactKey: Guid(4dccf62c740876c49bc4d62b770f953c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Carbon_base.png using Guid(4dccf62c740876c49bc4d62b770f953c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fc9ba1ac3284aff5811d94768b265e17') in 0.0255462 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.6_gameasset_BaseColor.png
+  artifactKey: Guid(5b1bf1e3ba241904cad45030d7277556) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.6_gameasset_BaseColor.png using Guid(5b1bf1e3ba241904cad45030d7277556) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '66dab3839d8205e6c5869032483be231') in 0.0225723 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs
+  artifactKey: Guid(476cc7d7cd9874016adc216baab94a0a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs using Guid(476cc7d7cd9874016adc216baab94a0a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '80727959a8b129f6c2d2cd389bf69d7e') in 0.0165906 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.5_gameasset_BaseColor.png
+  artifactKey: Guid(1a89a06ddc56f9244bee00af7e876b3d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.5_gameasset_BaseColor.png using Guid(1a89a06ddc56f9244bee00af7e876b3d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd01017495052710fd3680a8e79c0347b') in 0.0243186 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Modular Go-kart 1/textures/wheel.mat
+  artifactKey: Guid(0160d331e0e6bd9409e0e13f3fea6b44) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/wheel.mat using Guid(0160d331e0e6bd9409e0e13f3fea6b44) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '27ee7a4788d1fef0d3838688876919e7') in 0.0221525 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Settings/DefaultVolumeProfile.asset
+  artifactKey: Guid(ab09877e2e707104187f6f83e2f62510) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/DefaultVolumeProfile.asset using Guid(ab09877e2e707104187f6f83e2f62510) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd9a1aa5f442ddc6803219893b6719d81') in 0.016547 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Modular Go-kart 1/textures/Steering_Wheel_Sport_Car_blinn1_0_gameasset_BaseColor.png
+  artifactKey: Guid(aa94dd65cb234194abb4af55e807d40b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Steering_Wheel_Sport_Car_blinn1_0_gameasset_BaseColor.png using Guid(aa94dd65cb234194abb4af55e807d40b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6d811e3d22908e71962f01a5d2013c59') in 0.0242456 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset
+  artifactKey: Guid(18dc0cd2c080841dea60987a38ce93fa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/UniversalRenderPipelineGlobalSettings.asset using Guid(18dc0cd2c080841dea60987a38ce93fa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dbd6adaf7c54d4ced87361979839883d') in 0.0707382 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.7_gameasset_BaseColor.png
+  artifactKey: Guid(0727c8d773a010d4d9a0274be08c16ac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.7_gameasset_BaseColor.png using Guid(0727c8d773a010d4d9a0274be08c16ac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9fce53c3dbeb76db6461738e65e70b07') in 0.0231977 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.5_gameasset_Normal.png
+  artifactKey: Guid(afcddf499d73cd147b51ca2075fac680) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.5_gameasset_Normal.png using Guid(afcddf499d73cd147b51ca2075fac680) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3bc0f56c011eee1e46493da360f9a9db') in 0.0306615 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/internal_ground_ao_texture.jpeg
+  artifactKey: Guid(5d06856781c6d2b4ea68d9914f2d8a57) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/internal_ground_ao_texture.jpeg using Guid(5d06856781c6d2b4ea68d9914f2d8a57) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b6c2d0942cc615e3a523f47979aa468') in 0.0258301 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Modular Go-kart 1/textures/Cylinder.002_gameasset_BaseColor.png
+  artifactKey: Guid(4369e759b6635c549a65366a320b7bd9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Cylinder.002_gameasset_BaseColor.png using Guid(4369e759b6635c549a65366a320b7bd9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '23a2d8ec8d15542cbce4906d590487d4') in 0.0227174 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Body_Wings_metallic_silverwheels.png
+  artifactKey: Guid(e5788992948556a499a088aac80dfd12) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Body_Wings_metallic_silverwheels.png using Guid(e5788992948556a499a088aac80dfd12) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a9406d75a60a1c6abc0beea17d787965') in 0.0287799 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Materials/0eea4b826599b804f7b0db99e8741b3e.jpg
+  artifactKey: Guid(ee835340992c7bf448e0d131a9b612aa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Materials/0eea4b826599b804f7b0db99e8741b3e.jpg using Guid(ee835340992c7bf448e0d131a9b612aa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '319afefe81fb33a69a24a3ed0fab1cd0') in 0.0287917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.9_gameasset_BaseColor.png
+  artifactKey: Guid(b3cd765e5be526a4490b86d07761617b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.9_gameasset_BaseColor.png using Guid(b3cd765e5be526a4490b86d07761617b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '624883f594e109a90cdfbc4e6a531858') in 0.0284936 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.3_gameasset_BaseColor.png
+  artifactKey: Guid(b20713bd278300f41af5fe1b0c782bd5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.3_gameasset_BaseColor.png using Guid(b20713bd278300f41af5fe1b0c782bd5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c1b0ab311cff32059f14fb232eb0cfc1') in 0.025999 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Modular Go-kart 1/textures/Cylinder.002_gameasset.mat
+  artifactKey: Guid(f4cfa49f4620c914dbfb780a1296a763) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Cylinder.002_gameasset.mat using Guid(f4cfa49f4620c914dbfb780a1296a763) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '01b579bac177c8cbec0da848aeabb728') in 0.021461 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Modular Go-kart 1/textures/Cylinder.001_gameasset_BaseColor.png
+  artifactKey: Guid(b486abe1eca41dd40b70f9102ac5e199) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Cylinder.001_gameasset_BaseColor.png using Guid(b486abe1eca41dd40b70f9102ac5e199) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '08370fefcbbbb5f763213680f5d25349') in 0.0267043 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/TutorialInfo/Layout.wlt
+  artifactKey: Guid(eabc9546105bf4accac1fd62a63e88e6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TutorialInfo/Layout.wlt using Guid(eabc9546105bf4accac1fd62a63e88e6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '43fcdd8948938b6175f2413c6a9cdbaa') in 0.0154899 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Scripts/CarControls.inputactions
+  artifactKey: Guid(ef8128154b4cfb044a3f0aa7b3b24e91) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/CarControls.inputactions using Guid(ef8128154b4cfb044a3f0aa7b3b24e91) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '234550fd62fd6134f764e87dd90966c6') in 0.019584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Body_Wings_normal.png
+  artifactKey: Guid(53ae7e3b4c670cf40a2cd33cccb28639) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Body_Wings_normal.png using Guid(53ae7e3b4c670cf40a2cd33cccb28639) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3d5066b8d0c9ebdc529f34a8e26ddae3') in 0.0218539 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/F1.prefab
+  artifactKey: Guid(51989e7436d261645aba37e71e084dd7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/F1.prefab using Guid(51989e7436d261645aba37e71e084dd7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '74dd02fdb760b5bade8a15aa6457e30d') in 0.0434984 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 566
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.8_gameasset_BaseColor.png
+  artifactKey: Guid(9d570ceee1f05e84796c3b485269a703) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.8_gameasset_BaseColor.png using Guid(9d570ceee1f05e84796c3b485269a703) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd9ce7551762773c3ec895bec8b14f0c4') in 0.0256805 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/source/F1.fbx
+  artifactKey: Guid(96b095315b8dea14eb51062d0b99a1ee) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/source/F1.fbx using Guid(96b095315b8dea14eb51062d0b99a1ee) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e8fb2ae16705aab47198c9fdf4e650a') in 0.0796734 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 327
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.11_gameasset_BaseColor.png
+  artifactKey: Guid(9f95f3812b40fdb46884617f7433c47c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.11_gameasset_BaseColor.png using Guid(9f95f3812b40fdb46884617f7433c47c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eb7a0fe63a6acd74a0c22a2ad0bbee3e') in 0.0263349 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Modular Go-kart 1/textures/Cylinder.001_gameasset.mat
+  artifactKey: Guid(b6cbaf6afed35b04b8af8350a04fd090) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Cylinder.001_gameasset.mat using Guid(b6cbaf6afed35b04b8af8350a04fd090) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b1ebd5c943b91e1a1bfe132948ecf9e5') in 0.0260884 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Settings/Mobile_RPAsset.asset
+  artifactKey: Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/Mobile_RPAsset.asset using Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9ed1f1af1b8e3f46f452b18ecbe016c2') in 0.0505496 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.7_gameasset_Normal.png
+  artifactKey: Guid(d005bcccbbe1cd64e8a018ca9166fbfb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.7_gameasset_Normal.png using Guid(d005bcccbbe1cd64e8a018ca9166fbfb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cdedd7dbaf0c909464de110e99023edf') in 0.025778 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.9_gameasset_Normal.png
+  artifactKey: Guid(304c7dbe12fbbb849a210adfecced6cc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.9_gameasset_Normal.png using Guid(304c7dbe12fbbb849a210adfecced6cc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bc006b080e4866028dc1ca156fcb7db5') in 0.0232838 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.5_gameasset_Normal.png
+  artifactKey: Guid(84a5fd7d3cd982643989f715cd03c3cb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.5_gameasset_Normal.png using Guid(84a5fd7d3cd982643989f715cd03c3cb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b48466e60ae90452d7c7e954cda2aebb') in 0.0294099 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Settings/SampleSceneProfile.asset
+  artifactKey: Guid(10fc4df2da32a41aaa32d77bc913491c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/SampleSceneProfile.asset using Guid(10fc4df2da32a41aaa32d77bc913491c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '30d6b95ade8ec1badfa99d9e31d7a590') in 0.0143449 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Details_metallic.png
+  artifactKey: Guid(ded09efb4001d0446825ae74968154a9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Details_metallic.png using Guid(ded09efb4001d0446825ae74968154a9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'add49a152de13cb943859a1b57a81325') in 0.02084 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Cars/f1-mercedes-w13-concept/textures/Titanium_normal.png
+  artifactKey: Guid(b254893ae43b13740851f4c071468222) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Cars/f1-mercedes-w13-concept/textures/Titanium_normal.png using Guid(b254893ae43b13740851f4c071468222) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3f6234ae7985f6f86fe452b31719fd3e') in 0.0303058 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Modular Go-kart 1/textures/root.0.1_gameasset.mat
+  artifactKey: Guid(e4dd5550367503945b739179742fb090) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/root.0.1_gameasset.mat using Guid(e4dd5550367503945b739179742fb090) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5dbeea5b5f1fc6eec105222fdb679dd0') in 0.0234404 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scripts/CarSuspension.cs
+  artifactKey: Guid(69561e9b13b97c94eb4d9999e8d80d50) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/CarSuspension.cs using Guid(69561e9b13b97c94eb4d9999e8d80d50) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ffff6daec4fa0ba6ac7f3243906f9699') in 0.015044 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Modular Go-kart 1/textures/Steering_Wheel_Sport_Car_blinn1_0_gameasset.mat
+  artifactKey: Guid(6c9aa72e4f5011d4c9db0f8ddcf6f5dc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Modular Go-kart 1/textures/Steering_Wheel_Sport_Car_blinn1_0_gameasset.mat using Guid(6c9aa72e4f5011d4c9db0f8ddcf6f5dc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a7b93543f0fc7489a3c95c224453057f') in 0.0261076 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.723 seconds
+Refreshing native plugins compatible for Editor in 0.57 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.625 seconds
+Domain Reload Profiling: 1350ms
+	BeginReloadAssembly (252ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (78ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (406ms)
+		LoadAssemblies (337ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (176ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (156ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (626ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (476ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (111ms)
+			ProcessInitializeOnLoadAttributes (305ms)
+			ProcessInitializeOnLoadMethodAttributes (47ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 0.71 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6087 unused Assets / (4.5 MB). Loaded Objects now: 6794.
+Memory consumption went from 145.3 MB to 140.8 MB.
+Total: 7.623400 ms (FindLiveObjects: 0.558700 ms CreateObjectMapping: 0.612200 ms MarkObjects: 4.215700 ms  DeleteObjects: 2.235800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
